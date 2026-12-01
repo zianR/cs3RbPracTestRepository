@@ -1,0 +1,3 @@
+Zian Peter Carmellu P. Relon
+
+Abstraction - Making sure the user don't see the complex and unimportant stuff so that the interface is user friendly 
